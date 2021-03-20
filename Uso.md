@@ -6,7 +6,7 @@ Esta librería exporta mediante funciones un objeto xAPO, que para la librería 
 
 Se incluye 'Use-Example' donde se ve un ejemplo de uso sencillo.
 
-Funcionamiento:
+Funcionamiento (ver [Use-example/Use-example.cpp](https://github.com/alu0100969535/tfg-hrtf-felipe/blob/master/Use-example/Use-example.cpp)):
 * Cargar los filtros con a3d::utils::loadFilters
 * a3d::getXAPO nos devuelve el objeto xAPO
 * a3d::getEffectDescriptor nos devuelve una estructura XAUDIO2_EFFECT_DESCRIPTOR
