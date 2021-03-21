@@ -1,4 +1,4 @@
-Para instalar esta librería hay que hacer dos cosas en VS2019:
+Para instalar esta librería hay que hacer tres cosas en VS2019:
 
 * Indicar al compilador los encabezados (headers):
   Propiedades del proyecto, C/C++, Directorios de inclusión adicionales, añadimos la carpeta donde están los encabezados (headers).
